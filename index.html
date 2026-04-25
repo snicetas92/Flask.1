@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блог: Мои достижения и навыки</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Мой профессиональный блог</h1>
+        <p>Отслеживание прогресса и развитие навыков</p>
+    </header>
+
+    <main>
+        <section class="about">
+            <h2>Обо мне</h2>
+            <img src="https://via.placeholder.com/200" alt="Фото автора" class="profile-pic">
+            <p>Привет! Я изучаю современные технологии и делюсь своими успехами в этом блоге.</p>
+        </section>
+
+        <section class="progress">
+            <h2>Таблица прогресса по дисциплинам</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Тема / Дисциплина</th>
+                        <th>Python</th>
+                        <th>HTML</th>
+                        <th>CSS</th>
+                        <th>JavaScript</th>
+                        <th>Базы данных</th>
+                        <th>Алгоритмы</th>
+                        <th>Фреймворки</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Строка 1 -->
+                    <tr>
+                        <td>Тема 1: Основы программирования</td>
+                        <td>90%</td>
+                        <td>85%</td>
+                        <td>70%</td>
+                        <td>60%</td>
+                        <td>75%</td>
+                        <td>80%</td>
+                        <td>65%</td>
+                    </tr>
+                    <!-- Строка 2 -->
+                    <tr>
+                        <td>Тема 2: Веб-разработка</td>
+                        <td>80%</td>
+                        <td>95%</td>
+                        <td>90%</td>
+                        <td>75%</td>
+                        <td>70%</td>
+                        <td>75%</td>
+                        <td>85%</td>
+                    </tr>
+                    <!-- Строка 3 (Пустая) -->
+                    <tr>
+                        <td>Тема 3: Продвинутые технологии</td>
+                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                    </tr>
+                    <!-- Строка 4 (Пустая) -->
+                    <tr>
+                        <td>Тема 4: Финальный проект</td>
+                        <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Все права защищены.</p>
+    </footer>
+</body>
+</html>
